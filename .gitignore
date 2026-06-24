@@ -1,0 +1,39 @@
+# ============================================================
+# .gitignore for MySQL Projects
+# ============================================================
+
+# MySQL
+*.sql.bak
+*.ibd
+*.frm
+*.ib_logfile*
+*.err
+*.pid
+*.sock
+*.log
+mysql-bin.*
+mysql-bin.index
+ibdata*
+ibtmp*
+binlog.*
+relay-bin.*
+master-bin.*
+slave-relay-bin.*
+
+# Backup files
+*.backup
+*.dump
+*.bak
+
+# IDE / Editor
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+.DS_Store
+
+# OS
+Thumbs.db
+*.tmp
+desktop.ini
