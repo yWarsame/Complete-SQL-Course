@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # 🗄️ Complete SQL Course
 
 ## 📌 Overview
@@ -39,4 +39,3 @@ cd Complete-SQL-Course
 =======
 # Complete-SQL-Course
 Complete SQL Course with 21 Parts – All Scenarios
->>>>>>> adaa2484b8c441aafa2d5e8b132871886d3b7d78
